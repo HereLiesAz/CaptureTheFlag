@@ -77,7 +77,7 @@ dependencies {
     // A transitive dependency still asks for fragment 1.1.0, too old for the Activity Result API we use;
     // release builds fail lint on it.
     implementation("androidx.fragment:fragment:1.9.1")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.exifinterface:exifinterface:1.4.2")
     implementation("androidx.camera:camera-core:1.6.2")
     implementation("androidx.camera:camera-camera2:1.6.2")
