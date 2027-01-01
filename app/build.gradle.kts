@@ -27,6 +27,7 @@ android {
 
     namespace = "com.hereliesaz.capturetheflag"
     compileSdk = 37
+    compileSdkMinor = 2 // Compose AARs require Android API 37.1 or newer; targetSdk remains unchanged.
 
     defaultConfig {
         applicationId = "com.hereliesaz.capturetheflag"
