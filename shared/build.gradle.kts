@@ -9,7 +9,11 @@ plugins {
 kotlin {
     android {
         namespace = "com.hereliesaz.capturetheflag.shared"
-        compileSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 2
+            }
+        }
         minSdk = 28
     }
     // JVM target exists so the rules can be unit-tested without a device.
