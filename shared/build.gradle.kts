@@ -10,6 +10,7 @@ kotlin {
     android {
         namespace = "com.hereliesaz.capturetheflag.shared"
         compileSdk = 37
+        compileSdkMinor = 2 // Shared Compose AARs require Android API 37.1 or newer.
         minSdk = 28
     }
     // JVM target exists so the rules can be unit-tested without a device.
