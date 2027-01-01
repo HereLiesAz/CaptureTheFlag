@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/CaptureTheFlag",
+  "repository_id": "1387531037",
+  "workflow_path": ".github/workflows/android-release-aab.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "53119065934",
+  "attempt": "1",
+  "created_at": "2027-01-01T09:25:30Z",
+  "conclusion": "failure",
+  "target_sha": "15d6c1d18a15d2e50b5e83af600becc014bc273d",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 134573,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 134573,
+        "sha": "2a55568e6e246c50e547f64b5e1a806423892457"
+      }
+    ]
+  }
+}
